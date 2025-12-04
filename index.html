@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>حاسبة العمر الدقيقة</title>
+    
+    <!-- Telegram Web App Script -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    
+    <!-- Adsgram Script -->
+    <script src='//libtl.com/sdk.js' data-zone='10274259' data-sdk='show_10274259'></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo-area">
+                <span class="icon">🎂</span>
+                <h1>حاسبة العمر</h1>
+            </div>
+            <p class="subtitle">اكتشف تفاصيل عمرك بدقة</p>
+        </header>
+
+        <main>
+            <div class="input-card">
+                <label for="birthdate">تاريخ ميلادك</label>
+                <div class="date-input-wrapper">
+                    <input type="date" id="birthdate" required>
+                </div>
+                <button id="calcBtn" class="primary-btn">
+                    <span class="btn-text">احسب عمري</span>
+                    <span class="btn-icon">✨</span>
+                </button>
+            </div>
+
+            <div id="resultArea" class="result-area hidden">
+                <div class="age-card main-age">
+                    <h2>عمرك الآن</h2>
+                    <div class="age-display">
+                        <div class="age-unit">
+                            <span class="number" id="years">0</span>
+                            <span class="label">سنة</span>
+                        </div>
+                        <div class="separator">:</div>
+                        <div class="age-unit">
+                            <span class="number" id="months">0</span>
+                            <span class="label">شهر</span>
+                        </div>
+                        <div class="separator">:</div>
+                        <div class="age-unit">
+                            <span class="number" id="days">0</span>
+                            <span class="label">يوم</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-icon">📅</span>
+                        <span class="stat-label">يوم الولادة</span>
+                        <span class="stat-value" id="birthDayName">-</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">🔮</span>
+                        <span class="stat-label">البرج</span>
+                        <span class="stat-value" id="zodiac">-</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">🎭</span>
+                        <span class="stat-label">الجيل</span>
+                        <span class="stat-value" id="generation">-</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">🎂</span>
+                        <span class="stat-label">عيد ميلادك القادم</span>
+                        <span class="stat-value" id="nextBirthday">-</span>
+                    </div>
+                </div>
+
+                <div class="extra-stats">
+                    <h3>رحلة حياتك بالأرقام</h3>
+                    <div class="list-item">
+                        <span class="icon">💓</span>
+                        <div class="content">
+                            <span class="value" id="heartbeats">0</span>
+                            <span class="label">نبضة قلب</span>
+                        </div>
+                    </div>
+                    <div class="list-item">
+                        <span class="icon">😴</span>
+                        <div class="content">
+                            <span class="value" id="sleepHours">0</span>
+                            <span class="label">ساعة نوم</span>
+                        </div>
+                    </div>
+                    <div class="list-item">
+                        <span class="icon">🍽️</span>
+                        <div class="content">
+                            <span class="value" id="meals">0</span>
+                            <span class="label">وجبة طعام</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
